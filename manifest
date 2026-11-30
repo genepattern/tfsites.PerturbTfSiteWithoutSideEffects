@@ -1,7 +1,7 @@
 #tfsites.PerturbTfSiteWithoutSideEffects
 #Mon Nov 3 2025
 JVMLevel=
-LSID=urn:lsid:genepattern.org:module.analysis:00443
+LSID=urn:lsid:genepattern.org:module.analysis:00480
 author=Joe Solvasson, modified into a GenePattern module as Ted Liefeld
 commandLine=python /build/tfsites-webportal/07-perturbTfSiteWithoutSideEffects/07-combined-generateMotifDatabase-and-perturbTfSiteWithoutSideEffects.py  -s <DNA.sequence.to.annotate>  -n <primary.TF.name> <primary.affinity.reference.data>  <primary.core.binding.site.definition> <primary.PWM.data>  <primary.PWM.minimum.score>    <primary.SNV.effect.type.to.report> <affinity.optimization.threshold> <affinity.reduction.threshold> <secondary.affinity.information> <secondary.affinity.files> <secondary.PWM.data> <secondary.PWM.minimum.score> <secondary.minimum.binding.charge> -d .  <primary.motif.input.file> <primary.motif.input.format>  <primary.motif.filter.keywords> <primary.motif.use.pseudocounts> <primary.motif.background.frequencies> <primary.motif.output.name> <primary.motif.exact.match>  <secondary.motif.input.file> <secondary.motif.input.format> <secondary.motif.use.pseudocounts> <secondary.motif.filter.keywords>  <secondary.motif.background.frequencies> <secondary.motif.output.name> <secondary.motif.exact.match>
 
