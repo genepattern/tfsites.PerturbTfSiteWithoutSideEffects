@@ -417,5 +417,5 @@ src.repo=https://github.com/genepattern/tfsites.AnnotateAndVisualizeInSilicoSNVA
 taskDoc=
 taskType=Transcription factor analysis
 userid=ted
-version=Remove all as an option for SNV type to report.
+version=Updated to tfsites docker container v20.1. PWM minimum score defaults changed to 0.8.
 
