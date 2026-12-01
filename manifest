@@ -10,7 +10,7 @@ description=PerturbTfSiteWithoutSideEffects reports the secondary effects of mut
 documentationUrl=https://genepattern.github.io/tfsites.PerturbTfSiteWithoutSideEffects/v1/
 fileFormat=
 job.cpuCount=
-job.docker.image=genepattern/tfsites\:19.0
+job.docker.image=genepattern/tfsites\:20.1
 language=any
 name=tfsites.PerturbTfSiteWithoutSideEffects
 os=any
@@ -88,7 +88,7 @@ p5_value=
 
 p6_MODE=
 p6_TYPE=TEXT
-p6_default_value=0.7
+p6_default_value=0.8
 p6_description=PWM score required to predict a binding site.
 p6_fileFormat=
 p6_flag=
@@ -188,7 +188,7 @@ p12_value=
 
 p13_MODE=
 p13_TYPE=TEXT
-p13_default_value=0.7
+p13_default_value=0.8
 p13_description=PWM score required to predict a binding site.
 p13_fileFormat=
 p13_flag=
